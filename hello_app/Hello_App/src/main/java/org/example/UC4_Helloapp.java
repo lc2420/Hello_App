@@ -1,4 +1,4 @@
-public class HelloApp {
+public class UC4_Helloapp {
     public static void main(String[] args) {
         if (args.length > 0) {
             String names = String.join(", ", args);

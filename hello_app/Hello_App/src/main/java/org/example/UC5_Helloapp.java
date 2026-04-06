@@ -1,4 +1,4 @@
-public class HelloApp {
+public class UC5_Helloapp {
     public static void main(String[] args) {
         if (args.length == 0) {
             System.out.println("Hello, World!");
